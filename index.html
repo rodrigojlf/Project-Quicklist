@@ -12,67 +12,35 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Sora:wght@100..800&display=swap" rel="stylesheet">
 </head>
 <body>
+
   <header>
     <img src="assets/logo.svg" alt="">
     <span>quicklist</span>
   </header>
+
   <main>
-    <button id="back-button">← Voltar</button>
+    <button id="back-btn">← Voltar</button>
     <h1>Compras da semana</h1>
 
-    <form action="">
+    <form>
       <div>
         <input type="text" placeholder="Adicione um novo item" id="text-input">
-        <button id="add-item-btn">Adicionar item</button>
+        <button id="add-item-btn" type="submit">Adicionar item</button>
       </div>
-      <ul>
-        <li>
-          <div>
-            <div class="checkbox-container">
-              <div></div>
-              <input type="checkbox">
-            </div>
-            <span>Pão de forma</span>
-          </div>
-          <button class="remove-item-btn">
-            <img src="assets/icons/trash.svg" alt="">
-          </button>
-        </li>
-        <li>
-          <div>
-            <div class="checkbox-container">
-              <div></div>
-              <input type="checkbox">
-            </div>
-            <span>Pão de forma</span>
-          </div>
-          <button class="remove-item-btn">
-            <img src="assets/icons/trash.svg" alt="">
-          </button>
-        </li>
-        <li>
-          <div>
-            <div class="checkbox-container">
-              <div></div>
-              <input type="checkbox">
-            </div>
-            <span>Pão de forma</span>
-          </div>
-          <button class="remove-item-btn">
-            <img src="assets/icons/trash.svg" alt="">
-          </button>
-        </li>
-      </ul>
+
+      <ul></ul>
     </form>
-    <div id="warning-item-removed">
+
+    <div id="warning-item-removed" class="hide-warning">
       <div>
         <img src="assets/icons/warning.svg" alt="">
         <p>O item foi removido da lista</p>
       </div>
-      <img src="assets/icons/cross.svg" alt="">
+      <img id="close-warning" src="assets/icons/cross.svg" alt="">
     </div>
   </main>
   
   <script src="scripts.js"></script>
+
 </body>
 </html>
